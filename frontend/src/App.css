@@ -1,0 +1,140 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #d3dae5;
+  background: linear-gradient(90deg, #f2f8ff, #eef7f2);
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  color: #12324a;
+}
+
+.menu {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.menu-link {
+  color: #24506f;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.menu-link.active,
+.menu-link:hover {
+  background: #d8eefe;
+}
+
+.content {
+  padding: 1.25rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page {
+  display: grid;
+  gap: 1rem;
+}
+
+.two-col {
+  grid-template-columns: 2fr 1fr;
+}
+
+.stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #dde4ee;
+  border-radius: 14px;
+  padding: 1rem;
+  overflow: auto;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.75rem;
+}
+
+.stat-card {
+  background: #f8fbff;
+  border: 1px solid #dce8f8;
+  border-radius: 12px;
+  padding: 0.8rem;
+}
+
+.stat-card p {
+  margin: 0;
+  color: #5a6f84;
+}
+
+.stat-card h3 {
+  margin: 0.3rem 0 0;
+}
+
+.form {
+  display: grid;
+  gap: 0.6rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.6rem;
+  border-bottom: 1px solid #ecf1f6;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  padding: 0.6rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #c7d5e6;
+}
+
+button {
+  background: #1a7bd7;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+button.ghost {
+  background: #eef3f9;
+  color: #243446;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.error {
+  color: #b00020;
+}
+
+@media (max-width: 900px) {
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+}
